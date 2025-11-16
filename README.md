@@ -1,6 +1,5 @@
-# Verkkokauppojen kognitiivinen saavutettavuus – Vertailussa Amazon ja Zalando
+# Cognitive Accessibility in E-Commerce – In Comparison Amazon and Zalando
+In Finnish: "Verkkokauppojen kognitiivinen saavutettavuus – Vertailussa Amazon ja Zalando"
 
-Tietojenkäsittelyopin maisteriohjelmaan kuulunut opinnäytetyö
-
-Lisätiedot ja linkki valmiiseen työhön lisätään tänne lähiaikoina.
+More information and a link to my published Master's thesis will be added here in December 2025.
 
